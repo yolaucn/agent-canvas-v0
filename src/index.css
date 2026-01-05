@@ -1,0 +1,12 @@
+:root{
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,Helvetica,Arial;
+}
+
+html, body, #root{
+  height:100%;
+  margin:0;
+}
+
+* {
+  box-sizing: border-box;
+}
